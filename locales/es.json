@@ -1,0 +1,18 @@
+{
+  "lang": "Español",
+  "title": "Prompt Responsibly: aviso de tiempo con IA",
+  "desc": "En Corea, los juegos te avisan cada hora de cuánto llevas jugando. Ahora tu IA también. Para Claude, ChatGPT, Gemini y más.",
+  "elapsed": "Llevas {t} usando IA",
+  "warning": "El uso excesivo de IA puede interferir con la vida diaria",
+  "ui": {
+    "now": "Sesión actual",
+    "today": "Hoy {t}",
+    "next": "Próximo aviso en {t}",
+    "lang": "Idioma",
+    "auto": "Automático",
+    "every": "Avisar cada",
+    "sound": "Sonido",
+    "preview": "Vista previa",
+    "local": "Tus tiempos se guardan solo en este navegador"
+  }
+}

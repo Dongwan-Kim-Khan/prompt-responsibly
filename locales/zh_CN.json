@@ -1,0 +1,18 @@
+{
+  "lang": "简体中文",
+  "title": "Prompt Responsibly: AI 使用时长提醒",
+  "desc": "韩国游戏每小时都会提醒你已经玩了多久，现在用 AI 也会提醒。支持 Claude、ChatGPT、Gemini 等。",
+  "elapsed": "您已连续使用 AI {t}",
+  "warning": "过度使用 AI 可能会影响正常的日常生活",
+  "ui": {
+    "now": "连续使用",
+    "today": "今天 {t}",
+    "next": "距下次提醒 {t}",
+    "lang": "语言",
+    "auto": "自动",
+    "every": "提醒间隔",
+    "sound": "音效",
+    "preview": "预览",
+    "local": "记录只保存在本浏览器中"
+  }
+}

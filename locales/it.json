@@ -1,0 +1,18 @@
+{
+  "lang": "Italiano",
+  "title": "Prompt Responsibly: tempo passato con l'IA",
+  "desc": "In Corea i giochi ti ricordano ogni ora da quanto stai giocando. Ora lo fa anche la tua IA. Per Claude, ChatGPT, Gemini e altre.",
+  "elapsed": "Stai usando l'IA da {t}",
+  "warning": "L'uso eccessivo dell'IA può interferire con la vita quotidiana",
+  "ui": {
+    "now": "Sessione attuale",
+    "today": "Oggi {t}",
+    "next": "Prossimo avviso tra {t}",
+    "lang": "Lingua",
+    "auto": "Automatico",
+    "every": "Avvisa ogni",
+    "sound": "Suono",
+    "preview": "Anteprima",
+    "local": "I tuoi tempi restano in questo browser"
+  }
+}

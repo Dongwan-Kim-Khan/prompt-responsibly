@@ -1,0 +1,2 @@
+# The build writes LF; keep checkouts the same so a rebuild shows only real changes.
+* text=auto eol=lf

@@ -1,0 +1,18 @@
+{
+  "lang": "English",
+  "title": "Prompt Responsibly: AI Time Reminder",
+  "desc": "Korean games tell you every hour how long you have been playing. Now AI chats do too. For Claude, ChatGPT, Gemini and more.",
+  "elapsed": "You've been using AI for {t}",
+  "warning": "Excessive AI use may interfere with normal daily life",
+  "ui": {
+    "now": "Current streak",
+    "today": "Today {t}",
+    "next": "Next reminder in {t}",
+    "lang": "Language",
+    "auto": "Auto",
+    "every": "Remind every",
+    "sound": "Sound",
+    "preview": "Preview",
+    "local": "Your times never leave this browser"
+  }
+}

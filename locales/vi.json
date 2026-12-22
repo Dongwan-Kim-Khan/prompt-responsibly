@@ -1,0 +1,18 @@
+{
+  "lang": "Tiếng Việt",
+  "title": "Prompt Responsibly: nhắc thời gian dùng AI",
+  "desc": "Game Hàn Quốc cứ mỗi giờ lại nhắc bạn đã chơi bao lâu. Giờ dùng AI cũng được nhắc. Hỗ trợ Claude, ChatGPT, Gemini và hơn thế.",
+  "elapsed": "Bạn đã dùng AI liên tục {t}",
+  "warning": "Dùng AI quá nhiều có thể ảnh hưởng đến cuộc sống hằng ngày",
+  "ui": {
+    "now": "Phiên hiện tại",
+    "today": "Hôm nay {t}",
+    "next": "Lần nhắc tiếp theo sau {t}",
+    "lang": "Ngôn ngữ",
+    "auto": "Tự động",
+    "every": "Nhắc mỗi",
+    "sound": "Âm thanh",
+    "preview": "Xem thử",
+    "local": "Thời gian của bạn chỉ lưu trong trình duyệt này"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "prompt-responsibly",
+  "description": "Tells you every hour how long you have been using AI, like games do in Korea.",
+  "owner": {
+    "name": "Dongwan-Kim-Khan"
+  },
+  "plugins": [
+    {
+      "name": "prompt-responsibly",
+      "source": "./claude-code"
+    }
+  ]
+}

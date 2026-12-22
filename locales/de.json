@@ -1,0 +1,18 @@
+{
+  "lang": "Deutsch",
+  "title": "Prompt Responsibly: KI-Zeiterinnerung",
+  "desc": "In Korea erinnern Spiele stündlich daran, wie lange man schon spielt. Jetzt auch Ihre KI. Für Claude, ChatGPT, Gemini und mehr.",
+  "elapsed": "Sie nutzen KI seit {t}",
+  "warning": "Übermäßige KI-Nutzung kann den Alltag beeinträchtigen",
+  "ui": {
+    "now": "Aktuelle Sitzung",
+    "today": "Heute {t}",
+    "next": "Nächste Erinnerung in {t}",
+    "lang": "Sprache",
+    "auto": "Automatisch",
+    "every": "Intervall",
+    "sound": "Ton",
+    "preview": "Vorschau",
+    "local": "Ihre Zeiten bleiben in diesem Browser"
+  }
+}

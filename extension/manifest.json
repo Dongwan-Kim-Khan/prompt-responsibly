@@ -1,0 +1,46 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_title__",
+  "short_name": "Prompt Responsibly",
+  "description": "__MSG_desc__",
+  "version": "0.1.0",
+  "default_locale": "en",
+  "minimum_chrome_version": "116",
+  "icons": { "16": "icons/16.png", "32": "icons/32.png", "48": "icons/48.png", "128": "icons/128.png" },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": { "16": "icons/16.png", "32": "icons/32.png" }
+  },
+  "background": { "service_worker": "background.js", "type": "module" },
+  "permissions": ["storage", "alarms"],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://claude.ai/*",
+        "https://chatgpt.com/*",
+        "https://gemini.google.com/*",
+        "https://aistudio.google.com/*",
+        "https://notebooklm.google.com/*",
+        "https://notebook.google.com/*",
+        "https://www.perplexity.ai/*",
+        "https://copilot.microsoft.com/*",
+        "https://copilot.com/*",
+        "https://grok.com/*",
+        "https://chat.deepseek.com/*",
+        "https://chat.mistral.ai/*",
+        "https://chat.qwen.ai/*",
+        "https://www.kimi.com/*",
+        "https://www.genspark.ai/*",
+        "https://manus.im/*",
+        "https://poe.com/*",
+        "https://character.ai/*",
+        "https://wrtn.ai/*",
+        "https://v0.app/*",
+        "https://bolt.new/*",
+        "https://lovable.dev/*"
+      ],
+      "js": ["overlay.js", "content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

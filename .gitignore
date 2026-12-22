@@ -1,0 +1,5 @@
+node_modules/
+# source fonts, downloaded by the build
+.cache/
+# written by Claude Code while developing; lists your own MCP tools
+claude-code/.claude-plugin/types/

@@ -1,0 +1,18 @@
+{
+  "lang": "Türkçe",
+  "title": "Prompt Responsibly: yapay zekâ süresi",
+  "desc": "Kore'de oyunlar ne kadar oynadığınızı her saat hatırlatır. Artık yapay zekâ da öyle. Claude, ChatGPT, Gemini ve dahası için.",
+  "elapsed": "Yapay zekâ kullanım süreniz: {t}",
+  "warning": "Aşırı yapay zekâ kullanımı günlük yaşamı olumsuz etkileyebilir",
+  "ui": {
+    "now": "Şu anki oturum",
+    "today": "Bugün {t}",
+    "next": "Sonraki hatırlatmaya {t}",
+    "lang": "Dil",
+    "auto": "Otomatik",
+    "every": "Hatırlatma aralığı",
+    "sound": "Ses",
+    "preview": "Önizleme",
+    "local": "Süreleriniz yalnızca bu tarayıcıda saklanır"
+  }
+}

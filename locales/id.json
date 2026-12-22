@@ -1,0 +1,18 @@
+{
+  "lang": "Bahasa Indonesia",
+  "title": "Prompt Responsibly: pengingat waktu AI",
+  "desc": "Di Korea, gim mengingatkanmu tiap jam sudah berapa lama bermain. Kini AI juga. Untuk Claude, ChatGPT, Gemini, dan lainnya.",
+  "elapsed": "Kamu sudah memakai AI selama {t}",
+  "warning": "Penggunaan AI berlebihan dapat mengganggu kehidupan sehari-hari",
+  "ui": {
+    "now": "Sesi ini",
+    "today": "Hari ini {t}",
+    "next": "Pengingat berikutnya {t} lagi",
+    "lang": "Bahasa",
+    "auto": "Otomatis",
+    "every": "Ingatkan tiap",
+    "sound": "Suara",
+    "preview": "Pratinjau",
+    "local": "Catatan waktumu hanya disimpan di browser ini"
+  }
+}

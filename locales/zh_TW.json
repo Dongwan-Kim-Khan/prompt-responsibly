@@ -1,0 +1,18 @@
+{
+  "lang": "繁體中文",
+  "title": "Prompt Responsibly: AI 使用時間提醒",
+  "desc": "韓國遊戲每小時都會提醒你已經玩了多久，現在用 AI 也會提醒。支援 Claude、ChatGPT、Gemini 等。",
+  "elapsed": "您已連續使用 AI {t}",
+  "warning": "過度使用 AI 可能會影響正常的日常生活",
+  "ui": {
+    "now": "連續使用",
+    "today": "今天 {t}",
+    "next": "距下次提醒 {t}",
+    "lang": "語言",
+    "auto": "自動",
+    "every": "提醒間隔",
+    "sound": "音效",
+    "preview": "預覽",
+    "local": "紀錄只會存在這個瀏覽器"
+  }
+}

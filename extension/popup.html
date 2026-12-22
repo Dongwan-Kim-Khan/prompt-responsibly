@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Prompt Responsibly</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <img src="icons/48.png" width="48" height="48" alt="" />
+      <div>
+        <h1 data-ui="now"></h1>
+        <p id="clock"></p>
+      </div>
+    </header>
+    <div id="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100"><i></i></div>
+    <p class="facts"><span id="next"></span><span id="today"></span></p>
+
+    <form>
+      <label><span data-ui="lang"></span><select id="lang"></select></label>
+      <label><span data-ui="every"></span><select id="everyMs"></select></label>
+      <label><span data-ui="sound"></span><input id="sound" type="checkbox" role="switch" /></label>
+    </form>
+
+    <button type="button" id="preview"><img src="icons/bang.svg" width="12" height="24" alt="" /><span data-ui="preview"></span></button>
+
+    <footer data-ui="local"></footer>
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

@@ -1,0 +1,18 @@
+{
+  "lang": "Français",
+  "title": "Prompt Responsibly : rappel du temps d'IA",
+  "desc": "En Corée, les jeux rappellent toutes les heures depuis quand on joue. Vos IA aussi, désormais. Claude, ChatGPT, Gemini, etc.",
+  "elapsed": "Vous utilisez l'IA depuis {t}",
+  "warning": "Une utilisation excessive de l'IA peut perturber la vie quotidienne",
+  "ui": {
+    "now": "Session en cours",
+    "today": "Aujourd'hui {t}",
+    "next": "Prochain rappel dans {t}",
+    "lang": "Langue",
+    "auto": "Auto",
+    "every": "Intervalle de rappel",
+    "sound": "Son",
+    "preview": "Aperçu",
+    "local": "Vos durées restent dans ce navigateur"
+  }
+}

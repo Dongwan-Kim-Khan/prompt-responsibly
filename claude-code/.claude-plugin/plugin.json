@@ -1,0 +1,45 @@
+{
+  "name": "prompt-responsibly",
+  "version": "0.1.0",
+  "description": "Tells you every hour how long you have been using Claude Code, like games do in Korea. 14 languages.",
+  "author": {
+    "name": "Dongwan-Kim-Khan"
+  },
+  "license": "MIT",
+  "userConfig": {
+    "language": {
+      "type": "string",
+      "title": "Language",
+      "description": "Language of the notice. auto follows your system.",
+      "options": [
+        "auto",
+        "ko",
+        "en",
+        "ja",
+        "zh_CN",
+        "zh_TW",
+        "es",
+        "fr",
+        "de",
+        "pt_BR",
+        "it",
+        "ru",
+        "vi",
+        "id",
+        "tr"
+      ],
+      "default": "auto"
+    },
+    "every": {
+      "type": "string",
+      "title": "Remind every (minutes)",
+      "description": "How much use goes by between notices.",
+      "options": [
+        "30",
+        "60",
+        "120"
+      ],
+      "default": "60"
+    }
+  }
+}
